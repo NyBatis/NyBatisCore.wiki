@@ -25,7 +25,8 @@ NyBatis는 Java에서 DB를 다루기 위한 DMF(**D**ata **M**apper **F**ramewo
 
 ORM은 이미 2000년도부터 널리 사용되었기 때문에
 이에 대한 회의론 역시 오래 전부터 논의되어 왔는데요.
-**"ORM은 컴퓨터 사이언스의 베트남전쟁이다"**[^1] 라는 글은 읽어볼 만한 가치가 있습니다.
+**"ORM은 컴퓨터 사이언스의 베트남전쟁이다"**<sup>1</sup> 라는 글은 읽어볼 만한 가치가 있습니다.
+
 
 
 자바 계층에 맞춰 DB 스키마를 설계할 수 없는 프로젝트가 현실적으로는 상당히 많습니다.
@@ -47,7 +48,7 @@ ORM 진영의 QueryDSM 이라는 Query-By-Language 개발방식을 사용하다�
 
 ## 지향점
 
-은 총알은 없다[^2]는 유명한 격언이 있습니다.
+은 총알은 없다<sup>2</sup>는 유명한 격언이 있습니다.
 
 ORM과 SQL Mapper는 서로간 장단점이 있는 만큼, 현장에 적합한 기술을 사용하는 것이 최선의 방안이라 생각합니다.
 
@@ -62,6 +63,6 @@ ORM이 중심이고 SQL이 보조인 Hibernate와는 달리
 SQL이 중심이고 ORM이 보조인 개발환경을 제공하고자 합니다.
 
 
-[^1]: [Object-Relational mapping is the Vietnam of our industry, 2004, Ted Neward](http://blogs.tedneward.com/post/the-vietnam-of-computer-science)
+<sup>[1]: [Object-Relational mapping is the Vietnam of our industry, 2004, Ted Neward](http://blogs.tedneward.com/post/the-vietnam-of-computer-science)</sup>
 
-[^2]: No siver bullet - Fred Brooks, 1986, Essence and Accidents of Software Engineering
+<sup>[2]: No siver bullet - Fred Brooks, 1986, Essence and Accidents of Software Engineering</sup>
