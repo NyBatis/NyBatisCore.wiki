@@ -6,13 +6,13 @@ NyBatis는 Java에서 DB를 다루기 위한 DMF(**D**ata **M**apper **F**ramewo
 
 # 기능
 
-1. MyBatis(iBatis)에 필적하는 SQL 처리기능
+1. MyBatis(iBatis)에 상응하는 SQL 처리기능
  
    - 사용성 측면에서 MyBatis의 단점을 대폭 개선
 
 2. 단순 CRUD 작업에 적합한 간단한 ORM 기능 제공
 
-   - 단일 Table 처리만 지원
+   - 현재는 단일 Table 처리만 지원
 
 
 # 개발 배경
@@ -26,7 +26,6 @@ NyBatis는 Java에서 DB를 다루기 위한 DMF(**D**ata **M**apper **F**ramewo
 ORM은 이미 2000년도부터 널리 사용되었기 때문에
 이에 대한 회의론 역시 오래 전부터 논의되어 왔는데요.
 **"ORM은 컴퓨터 사이언스의 베트남전쟁이다"**[^1] 라는 글은 읽어볼 만한 가치가 있습니다.
-
 
 
 자바 계층에 맞춰 DB 스키마를 설계할 수 없는 프로젝트가 현실적으로는 상당히 많습니다.
@@ -57,11 +56,10 @@ SQL Mapper를 고집하는 것을 개발조직의 잘못된 관습으로 치부�
 
 단 MyBatis는 더 이상 널리 사용되지 않아 기능개선이 요원한 실정이기에
 사용성을 최신 트렌드에 맞게 대폭 개선하고
-단일 테이블 중심의 단순 CRUD SQL은 개발자가 만들지 않아도 되게끔 간단한 ORM 기술을 수용함으로써
+단일 테이블 기반의 단순 CRUD SQL은 만들지 않아도 되게끔 간단한 ORM 기술을 수용함으로써
 
 ORM이 중심이고 SQL이 보조인 Hibernate와는 달리
 SQL이 중심이고 ORM이 보조인 개발환경을 제공하고자 합니다.
-
 
 
 [^1]: [Object-Relational mapping is the Vietnam of our industry, 2004, Ted Neward](http://blogs.tedneward.com/post/the-vietnam-of-computer-science)
